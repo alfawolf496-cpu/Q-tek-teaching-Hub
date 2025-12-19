@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q Tek Teaching Hub - CXC Online Tutoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 Q Tek Teaching Hub</h1>
+    <p id="tagline" contenteditable="true">Learn from qualified teachers — anywhere</p>
+    <nav>
+        <a href="index.html">Home</a> | <a href="signup.html">Teacher Signup</a> | <a href="teacher.html">Teacher Login</a> | <a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Welcome to Q Tek Teaching Hub!</h2>
+    <p>Your go-to platform for CXC online tutoring. Find expert teachers, book sessions, and excel in your studies.</p>
+</section>
+
+<section class="intro">
+    <h2>Subjects We Offer</h2>
+    <ul id="subjects-list" contenteditable="true">
+        <li>� English A</li>
+        <li>📝 English B</li>
+        <li>📐 Mathematics</li>
+        <li>🧬 Biology</li>
+        <li>⚗️ Chemistry</li>
+        <li>⚛️ Physics</li>
+        <li>🌍 Geography</li>
+        <li>📜 History</li>
+        <li>👥 Social Studies</li>
+        <li>💼 Principles of Accounts</li>
+        <li>🏢 Principles of Business</li>
+        <li>� Entrepreneurship</li>
+        <li>�📊 Economics</li>
+        <li>💻 Information Technology</li>
+        <li>🏝️ Caribbean History</li>
+        <li>🎨 Visual Arts</li>
+        <li>🎵 Music</li>
+        <li>⚽ Physical Education</li>
+        <li>🗣️ Communication Studies</li>
+        <li>📚 Literatures in English</li>
+        <li>🔬 Integrated Science</li>
+        <li>🌿 Agricultural Science</li>
+        <li>🏭 Technical Drawing</li>
+        <li>🛠️ Building Technology</li>
+        <li>🚗 Mechanical Engineering Technology</li>
+        <li>💡 Electrical and Electronic Technology</li>
+    </ul>
+</section>
+
+<section class="booking">
+    <h2>Book a Tutoring Session</h2>
+    <p>Ready to learn? Book your session now! 🚀</p>
+    <form id="booking-form">
+        <input type="text" name="student-name" placeholder="Student Name" required>
+        <input type="email" name="email" placeholder="Parent/Student Email" required>
+        <select id="subject-select" name="subject" required>
+            <option>Select Subject</option>
+            <option>English A</option>
+            <option>English B</option>
+            <option>Mathematics</option>
+            <option>Biology</option>
+            <option>Chemistry</option>
+            <option>Physics</option>
+            <option>Geography</option>
+            <option>History</option>
+            <option>Social Studies</option>
+            <option>Principles of Accounts</option>
+            <option>Principles of Business</option>
+            <option>Entrepreneurship</option>
+            <option>Economics</option>
+            <option>Information Technology</option>
+            <option>Caribbean History</option>
+            <option>Visual Arts</option>
+            <option>Music</option>
+            <option>Physical Education</option>
+            <option>Communication Studies</option>
+            <option>Literatures in English</option>
+            <option>Integrated Science</option>
+            <option>Agricultural Science</option>
+            <option>Technical Drawing</option>
+            <option>Building Technology</option>
+            <option>Mechanical Engineering Technology</option>
+            <option>Electrical and Electronic Technology</option>
+        </select>
+        <select name="sessionType" id="session-type" required>
+            <option value="individual">Individual Session</option>
+            <option value="group">Group Session</option>
+        </select>
+        <input type="number" name="groupSize" placeholder="Number of Students in Group" id="group-size-input" style="display: none;" min="2" max="20">
+        <div id="teacher-list"></div>
+        <input type="file" id="assignment-file" name="assignment-file" accept=".pdf,.doc,.docx,.txt,.jpg,.png">
+        <label for="assignment-file">Upload Assignment/Work (optional)</label>
+        <button type="submit">Request Session</button>
+    </form>
+</section>
+
+<section class="rating" id="rating-section" style="display: none;">
+    <h2>Rate Your Tutor (Anonymous)</h2>
+    <p>Help us improve! Rate your recent tutoring session.</p>
+    <form id="rating-form">
+        <label>Explains clearly:</label>
+        <select id="rating1" required>
+            <option value="">Select</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select><br>
+        <label>Knowledge of subject:</label>
+        <select id="rating2" required>
+            <option value="">Select</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select><br>
+        <label>Patience & attitude:</label>
+        <select id="rating3" required>
+            <option value="">Select</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select><br>
+        <label>Helpfulness:</label>
+        <select id="rating4" required>
+            <option value="">Select</option>
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select><br>
+        <select id="rate-teacher-select" required>
+            <option>Select Tutor to Rate</option>
+        </select><br>
+        <textarea placeholder="Optional comment (anonymous)"></textarea><br>
+    <button type="submit">Submit Rating</button>
+    </form>
+</section>
+
+<section class="payment" id="payment-section" style="display: none;">
+    <h2>Payment for Tutoring Session</h2>
+    <p>Secure payment via Stripe (Test Mode)</p>
+    <p id="payment-amount">Amount: JMD $0</p>
+    <div id="card-element"></div>
+    <button id="pay-button">Pay Now</button>
+    <div id="payment-result"></div>
+</section>
+
+<section class="chat" id="chat-section" style="display: none;">
+    <h2>Live Chat with Tutor</h2>
+    <div id="messages" style="border: 1px solid #ccc; height: 200px; overflow-y: scroll; padding: 10px;"></div>
+    <input id="chat-input" placeholder="Type your message" style="width: 70%;">
+    <button onclick="sendMessage()">Send</button>
+    <button onclick="closeChat()">Close Chat</button>
+    <div id="video-section" style="display: none; margin-top: 20px;">
+        <h3>Video Chat</h3>
+        <video id="localVideo" autoplay muted style="width: 300px;"></video>
+        <video id="remoteVideo" autoplay style="width: 300px;"></video>
+        <button onclick="startVideo()">Start Video</button>
+        <button onclick="endVideo()">End Video</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Q Tek Teaching Hub 🌟</p>
+</footer>
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="/socket.io/socket.io.js"></script><script src="script.js"></script>
+</body>
+</html>
